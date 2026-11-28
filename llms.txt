@@ -1,0 +1,14 @@
+# DocKit — Free PDF Editor, Scanner
+> DocKit is a free PDF editor and document scanner app for Android (package: com.dockit.pdftools), developed by Arsalan Afsar. All 35+ tools are free — no subscription, no in-app purchases, no account — and every tool runs on-device, fully offline. Supported by ads only.
+
+## Download
+- [DocKit on Google Play](https://play.google.com/store/apps/details?id=com.dockit.pdftools): Free download for Android
+
+## Main page
+- [DocKit homepage](https://arsalan1000h.github.io/): Features, screenshots, FAQ and honest notes
+
+## Key facts
+- 35+ PDF tools: merge, split, compress, document scanner with auto edge detection, OCR (English/Latin), sign & fill, annotate, PDF to Word/Excel/PowerPoint (text only), password protect, True Redact, watermark, page numbers, reorder, rotate & crop, read aloud, night mode, translate
+- Price: free; ads only; no pro version or paywall
+- Works fully offline; files never leave the device
+- Developer: Arsalan Afsar — contact aarsalanafsar@gmail.com
