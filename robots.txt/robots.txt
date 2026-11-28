@@ -1,1 +1,0 @@
-User-agent: *Allow: /Sitemap: https://arsalan1000h.github.io/sitemap.xml
