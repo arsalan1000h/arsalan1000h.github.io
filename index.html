@@ -98,7 +98,8 @@
     .btn { padding:12px 26px; font-size:1rem; }
     main { padding:24px 16px 8px; }
     h2 { font-size:1.3rem; margin:26px 0 10px; }
-    .shots img { width:150px; min-width:0; flex:0 0 auto; }
+    .shots { flex-wrap:nowrap; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; padding-bottom:10px; }
+    .shots img { width:160px; min-width:0; flex:0 0 auto; scroll-snap-align:start; }
   }
 </style>
 </head>
